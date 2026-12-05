@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-04T06:35:52.027414+00:00",
+  "generated_at_utc": "2026-12-05T14:51:54.151084+00:00",
   "sources": {
     "lnw": {
       "name": "lnw",
       "ok": false,
       "error": "RefreshError: ('invalid_client: The OAuth client was not found.', {'error': 'invalid_client', 'error_description': 'The OAuth client was not found.'})",
       "row_count": 0,
-      "last_run_utc": "2026-12-04T06:35:13.796205+00:00",
+      "last_run_utc": "2026-12-05T14:51:15.575581+00:00",
       "covered_date": null
     },
     "octopus": {
@@ -14,7 +14,7 @@
       "ok": false,
       "error": "RefreshError: ('invalid_client: The OAuth client was not found.', {'error': 'invalid_client', 'error_description': 'The OAuth client was not found.'})",
       "row_count": 0,
-      "last_run_utc": "2026-12-04T06:35:13.948450+00:00",
+      "last_run_utc": "2026-12-05T14:51:15.653279+00:00",
       "covered_date": null
     },
     "bgaming": {
@@ -22,7 +22,7 @@
       "ok": false,
       "error": "RuntimeError: BGaming scrape timed out: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[name=\\\"email\\\"]\")\n",
       "row_count": 0,
-      "last_run_utc": "2026-12-04T06:35:14.092716+00:00",
+      "last_run_utc": "2026-12-05T14:51:15.718636+00:00",
       "covered_date": null
     },
     "crowncoins": {
@@ -30,24 +30,24 @@
       "ok": true,
       "error": null,
       "row_count": 1,
-      "last_run_utc": "2026-12-04T06:35:46.470420+00:00",
-      "covered_date": "2026-12-03"
+      "last_run_utc": "2026-12-05T14:51:48.649103+00:00",
+      "covered_date": "2026-12-04"
     },
     "godfather": {
       "name": "godfather",
       "ok": false,
       "error": "RefreshError: ('invalid_client: The OAuth client was not found.', {'error': 'invalid_client', 'error_description': 'The OAuth client was not found.'})",
       "row_count": 0,
-      "last_run_utc": "2026-12-04T06:35:51.878682+00:00",
+      "last_run_utc": "2026-12-05T14:51:54.083454+00:00",
       "covered_date": null
     }
   },
   "day": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "rows": [
       {
         "source": "crowncoins",
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "net_revenue_eur": 0.0,
         "notes": null
       }
@@ -63,8 +63,8 @@
     }
   },
   "week": {
-    "from": "2026-11-28",
-    "to": "2026-12-04",
+    "from": "2026-11-29",
+    "to": "2026-12-05",
     "by_game": [
       {
         "source": "crowncoins",
@@ -77,15 +77,6 @@
       }
     ],
     "by_day": [
-      {
-        "date": "2026-11-28",
-        "lnw": 0.0,
-        "octopus": 0.0,
-        "bgaming": 0.0,
-        "crowncoins": 0.0,
-        "tidal": 0.0,
-        "combined": 0.0
-      },
       {
         "date": "2026-11-29",
         "lnw": 0.0,
@@ -115,6 +106,15 @@
       },
       {
         "date": "2026-12-03",
+        "lnw": 0.0,
+        "octopus": 0.0,
+        "bgaming": 0.0,
+        "crowncoins": 0.0,
+        "tidal": 0.0,
+        "combined": 0.0
+      },
+      {
+        "date": "2026-12-04",
         "lnw": 0.0,
         "octopus": 0.0,
         "bgaming": 0.0,
@@ -173,6 +173,15 @@
         "crowncoins": 0.0,
         "tidal": 0.0,
         "combined": 0.0
+      },
+      {
+        "date": "2026-12-04",
+        "lnw": 0.0,
+        "octopus": 0.0,
+        "bgaming": 0.0,
+        "crowncoins": 0.0,
+        "tidal": 0.0,
+        "combined": 0.0
       }
     ],
     "cumulative": [
@@ -190,6 +199,12 @@
       },
       {
         "date": "2026-12-03",
+        "lnw_cum": 0.0,
+        "tidal_cum": 0.0,
+        "combined_cum": 0.0
+      },
+      {
+        "date": "2026-12-04",
         "lnw_cum": 0.0,
         "tidal_cum": 0.0,
         "combined_cum": 0.0
