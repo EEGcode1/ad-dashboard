@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-16T01:42:43.939129+00:00",
+  "generated_at_utc": "2026-12-16T16:27:35.976160+00:00",
   "sources": {
     "lnw": {
       "name": "lnw",
       "ok": false,
       "error": "RefreshError: ('invalid_client: The OAuth client was not found.', {'error': 'invalid_client', 'error_description': 'The OAuth client was not found.'})",
       "row_count": 0,
-      "last_run_utc": "2026-12-16T01:42:05.982316+00:00",
+      "last_run_utc": "2026-12-16T16:26:57.454220+00:00",
       "covered_date": null
     },
     "octopus": {
@@ -14,7 +14,7 @@
       "ok": false,
       "error": "RefreshError: ('invalid_client: The OAuth client was not found.', {'error': 'invalid_client', 'error_description': 'The OAuth client was not found.'})",
       "row_count": 0,
-      "last_run_utc": "2026-12-16T01:42:06.045761+00:00",
+      "last_run_utc": "2026-12-16T16:26:57.602260+00:00",
       "covered_date": null
     },
     "bgaming": {
@@ -22,7 +22,7 @@
       "ok": false,
       "error": "RuntimeError: BGaming scrape timed out: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[name=\\\"email\\\"]\")\n",
       "row_count": 0,
-      "last_run_utc": "2026-12-16T01:42:06.093573+00:00",
+      "last_run_utc": "2026-12-16T16:26:57.762070+00:00",
       "covered_date": null
     },
     "crowncoins": {
@@ -30,7 +30,7 @@
       "ok": true,
       "error": null,
       "row_count": 1,
-      "last_run_utc": "2026-12-16T01:42:39.091691+00:00",
+      "last_run_utc": "2026-12-16T16:27:30.088926+00:00",
       "covered_date": "2026-12-15"
     },
     "godfather": {
@@ -38,7 +38,7 @@
       "ok": false,
       "error": "RefreshError: ('invalid_client: The OAuth client was not found.', {'error': 'invalid_client', 'error_description': 'The OAuth client was not found.'})",
       "row_count": 0,
-      "last_run_utc": "2026-12-16T01:42:43.883603+00:00",
+      "last_run_utc": "2026-12-16T16:27:35.828848+00:00",
       "covered_date": null
     }
   },
